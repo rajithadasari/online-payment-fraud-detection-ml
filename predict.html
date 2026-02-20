@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction</title>
+</head>
+<body>
+<h2>Enter Transaction Details</h2>
+
+<form action="/submit" method="post">
+    Step: <input type="text" name="step"><br><br>
+    Type (0=CASH_OUT,1=PAYMENT,2=TRANSFER): <input type="text" name="type"><br><br>
+    Amount: <input type="text" name="amount"><br><br>
+    Old Balance Orig: <input type="text" name="oldbalanceOrg"><br><br>
+    New Balance Orig: <input type="text" name="newbalanceOrig"><br><br>
+    Old Balance Dest: <input type="text" name="oldbalanceDest"><br><br>
+    New Balance Dest: <input type="text" name="newbalanceDest"><br><br>
+
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
